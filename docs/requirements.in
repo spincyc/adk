@@ -7,6 +7,6 @@
 #
 # MkDocs stays at 1.6: Material for MkDocs does not support MkDocs 2.
 mkdocs==1.6.1
-mkdocs-material==9.7.7
-pymdown-extensions==12.1
-pyyaml==6.0.3
+mkdocs-material==9.8.2
+pymdown-extensions==13.1.2
+pyyaml==6.0.4
